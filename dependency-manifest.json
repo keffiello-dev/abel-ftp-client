@@ -1,0 +1,79 @@
+{
+  "python": "3.12.10 x64",
+  "runtime_sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+  "wheels": [
+    {
+      "filename": "bcrypt-5.0.0-cp39-abi3-win_amd64.whl",
+      "sha256": "64ee8434b0da054d830fa8e89e1c8bf30061d539044a39524ff7dec90481e5c2"
+    },
+    {
+      "filename": "cffi-2.1.1-cp312-cp312-win_amd64.whl",
+      "sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a"
+    },
+    {
+      "filename": "cryptography-50.0.2-cp311-abi3-win_amd64.whl",
+      "sha256": "7afa5a6602a9f29af1f3a2965f831bae7c9d5d597b7cbb716d41ab3b7d89879c"
+    },
+    {
+      "filename": "invoke-3.0.3-py3-none-any.whl",
+      "sha256": "f11327165e5cbb89b2ad1d88d3292b5113332c43b8553b494da435d6ec6f5053"
+    },
+    {
+      "filename": "paramiko-5.0.0-py3-none-any.whl",
+      "sha256": "b7044611c30140d9a75261653210e2002977b71a0497ff3ba0d98d7edbf62f7c"
+    },
+    {
+      "filename": "pycparser-3.11-py3-none-any.whl",
+      "sha256": "51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80"
+    },
+    {
+      "filename": "pynacl-1.6.2-cp38-abi3-win_amd64.whl",
+      "sha256": "62985f233210dee6548c223301b6c25440852e13d59a8b81490203c3227c5ba0"
+    },
+    {
+      "filename": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+      "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+    },
+    {
+      "filename": "shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+      "sha256": "a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e"
+    }
+  ],
+  "layout": "compact4; root Qt DLLs retained conservatively; no QML/build tools",
+  "app_version": "4.1.0",
+  "app_files": {
+    "abel_ftp/__init__.py": "8de809318b925bdd152a2328b5574d01a901bd854f8ab9be039a1ec8956e847f",
+    "abel_ftp/__main__.py": "2ce64141bb2c5ddac7c792c5a5f0d29af0652957ddf4711291445e8ad055f7ad",
+    "abel_ftp/adapters.py": "b6ca88e76ab4fb452ae326bbbf9e88f53e35217dded84644dcc8dbacb4bfc9b8",
+    "abel_ftp/assets/abel-ftp.ico": "8b0ee4c4a52ee6bc67c1348b1d46988928eee36fc90afb7a350fe1c70e7ad494",
+    "abel_ftp/assets/abel-ftp.png": "dd40382c35a23e00497c725884a2b4c21f829e55d8187777d1ff0d65b6f6e676",
+    "abel_ftp/compare.py": "c28391b53c284c8686b54e1e4d7dc59f4b370c7a4c79f2f374d325055c42e8f6",
+    "abel_ftp/conveniences.py": "40a79bc60227e21ecb8323b85ca95134e446b8446fe904fccab3a4b091818b3d",
+    "abel_ftp/history.py": "78ec8796db835375b9749338fc2ad622d3e2ccbdd74faded71d98983f11f6b0c",
+    "abel_ftp/jobs.py": "352e77e32a38174fa71af9f99f4adce009d0965087c7918143c08a1e9d1fc6b2",
+    "abel_ftp/lazy.py": "d2f9c61a79f1574b05b87e7d301ea365459335d15af97f7bf906bfb6597812ef",
+    "abel_ftp/migration.py": "d497a2ebafdb1e5e0a491a163bbdcf8953f838ec07f09816d7e479b15ce6c4bc",
+    "abel_ftp/models.py": "e79053e6a5a834348b5514e66ceae4f41ca376340552c3658f8389c1c5babc28",
+    "abel_ftp/preview.py": "6b31bf8bb9d987d91c8ab7e3c19ce90ea3a36029eabbac62df6b524f1b034e7f",
+    "abel_ftp/profiles.py": "87c3d2cf891ad4eeeef342f14028e35656c9c974abd2e6c764e4ff594012d6f1",
+    "abel_ftp/publication.py": "0d4d9e60114c109793929987f53cb5f104efc45eadbed820c4a1baa171eb22c5",
+    "abel_ftp/publication_batches.py": "fab17f76658d280c71ab2e329d9d33d928f45a27f1185f40e8676c040b1f8482",
+    "abel_ftp/publication_plan.py": "b50d6db41219d14644addf7e791b60849f1ffadf498b1283ff30fd5c13c17b3d",
+    "abel_ftp/rate_limit.py": "e6b2457ac3d114c6465bebdd1f6727625da7d4329088c051bca312980a5ecf73",
+    "abel_ftp/recovery.py": "2309de43a7aa583179fd1accdc6d4f4ffc86800d891dc603ef6bfdbfd78ef5ce",
+    "abel_ftp/scheduler.py": "f1372f3137ff9c672175cf8befbf4a9d21697faf4018e2409f3ff6809c4c8777",
+    "abel_ftp/search.py": "8281a3f22d0ded0edceab06d18223307fc5f46f0dce57552ebaa1df81fa51887",
+    "abel_ftp/sectigo-intermediate.pem": "4c5e519b0a9226b0aae0f7bfdc5f47e2801ab8852845b5783f951e0ee19d081c",
+    "abel_ftp/transfers.py": "55d52cc24328f6f457e5994526ec133ce03362a4fc022e7ca923c0ed80ee0542",
+    "abel_ftp/trust.py": "f9df4f1d43a1a20fdf021b6d9c41d7d7053e64d141823d916ecf480fd64981b6",
+    "abel_ftp/ui.py": "c7d6848b5963c28edbd63dd9b58b1538d06a9064080547479d0512746b996acf",
+    "abel_ftp/v2_dialogs.py": "1bfd2ae8f62135df1a8dee544f6b1c5a59a3b56eb8fa740ec77a3f72f3c4ab25",
+    "abel_ftp/v3_dialogs.py": "b6ea7413e2311da2b04d3fe989a6bd873fda73713e7d13d7635508b74db9d1bc",
+    "abel_ftp/verification.py": "1aa96342267315b76e9bc75d11d6dd63ddb94a3494ce055982a42a77c571a0ed",
+    "abel_ftp/website_dialogs.py": "caea52773b3afd859bd65e6700ec2368f6ca70dc6145e9f98ddc2115cf437a7a",
+    "abel_ftp/website_projects.py": "547e8a0c66629f8673c0214568dd384730ae7017ac63958b200f720da20c5b99",
+    "abel_ftp/worker.py": "81c26629b76e8d409263f5c95278868583fdfc21a540557fc81735842705e985",
+    "abel_ftp/workflow.py": "d5dd454831ed5e608d637a15da5c52a99c32a6dbfcd8654b4a8b1f136ed0dda9",
+    "abel_ftp/workspace.py": "d99161fc5958d35cc071a71d07d0198762591b85e606edfec51e57f965e0a078"
+  }
+}
