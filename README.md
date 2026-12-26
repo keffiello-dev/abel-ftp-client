@@ -1,13 +1,24 @@
-# abel-ftp-client
+# ABEL FTP Client
 
-Source snapshot associated with Microsoft Store package version 4.1.1.0.
+[![Windows build](https://github.com/keffiello-dev/abel-ftp-client/actions/workflows/windows-build.yml/badge.svg)](https://github.com/keffiello-dev/abel-ftp-client/actions/workflows/windows-build.yml)
 
-Status: publication preparation, not yet published or accepted by SignPath.
+Windows desktop application, released as free software under GNU AGPL version 3 or later. This repository starts from the source snapshot included in the local Microsoft Store package **4.1.1.0**, matching the package name and version displayed in Partner Center. CI adds a new build path; its output is not claimed to be byte-identical to the existing Store binary.
 
-The application sources were extracted from the local MSIX with the same filename and version displayed in Partner Center. Server-side binary equality was not established. See the accompanying verification report.
+## Download and build
 
-Before publication: complete licensing and privacy review, inspect flagged lines, and implement and test a clean build from source.
+Open **Actions → Windows build → a successful run → Artifacts** to download the unsigned Windows x64 build (GitHub login may be required). Extract the download and run `ABEL FTP Client/ABEL FTP Client.exe`. Current builds are unsigned and may trigger Windows security warnings. There is no signed public release yet.
 
-## License
-The original ABEL FTP Client project code is licensed under GNU AGPL version 3 or later (AGPL-3.0-or-later), as authorized by its owner. See LICENSE.txt. Third-party components retain their own licenses; see THIRD-PARTY-NOTICES.md.
+Build locally on Windows x64 with Python 3.12.10:
 
+```powershell
+python -m pip install -r requirements.txt -r build-requirements.txt
+python scripts/build_windows.py
+```
+
+## Code signing policy
+
+See [Code signing policy](CODE_SIGNING_POLICY.md). SignPath application is being prepared; no signing service is active yet. Signing will require a reviewed build and manual approval.
+
+## Privacy and license
+
+See [privacy policy](PRIVACY.md), [AGPL license](LICENSE.txt), and third-party notices. Dependencies retain their own licenses. Do not upload personal documents, passwords or connection profiles to this repository.

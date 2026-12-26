@@ -9,3 +9,5 @@ dist/
 *.p12
 .env*
 !*.example
+
+release/
